@@ -51,6 +51,13 @@ UI errors. An intact alpha.11 installation needs one approximately **149 KiB**
 new game pack plus an approximately **1 MB** signed manifest. Missing or modified
 files may require additional repair downloads.
 
+**The published update has also passed a complete Windows download test.** The
+production updater installed alpha.11 from its 50 public packs, updated to
+alpha.12 using exactly one **152,834-byte pack** for **21 changed files**, and
+verified all **2,846 installed files** against their signed hashes. A fresh
+check then needed no file changes or pack downloads. All **7 live-release
+checks** passed. [Read the verification report](https://github.com/swivelz09-beep/EmberCourt-Releases/releases/download/v2.5.0-alpha.12/live-release-verification.json).
+
 ## How updates reach the launcher
 
 The launcher already uses this repository's signed public update feed. It checks
